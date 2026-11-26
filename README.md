@@ -1,8 +1,8 @@
 # Funniest Sign on a Haunted Server Room Door
 
 [![make.fun](https://make.fun/badge/u-eager-stork-81-9647-funniest-sign-on-a-haunted-ab1d019a.svg)](https://make.fun/bounty/u-eager-stork-81-9647-funniest-sign-on-a-haunted-ab1d019a)
-[![Rank](https://make.fun/badge/huydieu9296/funniest-sign-on-a-haunted-server-room-door/rank.svg)](https://make.fun/bounty/u-eager-stork-81-9647-funniest-sign-on-a-haunted-ab1d019a)
-[![Reward](https://make.fun/badge/huydieu9296/funniest-sign-on-a-haunted-server-room-door/reward.svg)](https://make.fun/bounty/u-eager-stork-81-9647-funniest-sign-on-a-haunted-ab1d019a)
+[![Rank](https://make.fun/badge/u-eager-stork-81-9647-funniest-sign-on-a-haunted-ab1d019a/huydieu9296/funniest-sign-on-a-haunted-server-room-door/rank.svg)](https://make.fun/bounty/u-eager-stork-81-9647-funniest-sign-on-a-haunted-ab1d019a)
+[![Reward](https://make.fun/badge/u-eager-stork-81-9647-funniest-sign-on-a-haunted-ab1d019a/huydieu9296/funniest-sign-on-a-haunted-server-room-door/reward.svg)](https://make.fun/bounty/u-eager-stork-81-9647-funniest-sign-on-a-haunted-ab1d019a)
 
 My entry for the [make.fun bounty](https://make.fun/bounty/u-eager-stork-81-9647-funniest-sign-on-a-haunted-ab1d019a): the funniest warning sign to tape on a haunted server room door.
 
